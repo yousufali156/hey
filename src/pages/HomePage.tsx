@@ -1,7 +1,12 @@
-import React from 'react'
+import React from "react";
 
-export default function HomePage() {
+const HomePage = () => {
   return (
-    <div>HomePage</div>
-  )
-}
+    <div style={{ textAlign: "center", marginTop: "50px" }}>
+      <h1>Welcome to Hey App 🎉</h1>
+      <p>This is the Home Page.</p>
+    </div>
+  );
+};
+
+export default HomePage;

@@ -1,7 +1,11 @@
-import React from 'react'
+import React from "react";
 
-export default function Navbar() {
+const Navbar = () => {
   return (
-    <div>Navbar</div>
-  )
-}
+    <nav style={{ padding: "10px", background: "#282c34", color: "white" }}>
+      <h2>Hey App</h2>
+    </nav>
+  );
+};
+
+export default Navbar;
